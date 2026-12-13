@@ -87,6 +87,7 @@ public final actor SoundEffectManager {
         }
 
         allPlayers.removeAll(where: { $0.url == url })
+        counters[url] = nil
     }
 
     private func _play(url: URL) {
